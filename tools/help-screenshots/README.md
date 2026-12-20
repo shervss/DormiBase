@@ -1,6 +1,6 @@
 # Manual screenshots
 
-Takes the pictures of the **Help & User Manual** from the real DormBase pages, then adds the numbers and lines. The website does not need this folder to run.
+Takes the pictures of the **Help & User Manual** from the real DormiBase pages, then adds the numbers and lines. The website does not need this folder to run.
 
 ## When to use it
 

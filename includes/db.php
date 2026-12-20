@@ -20,9 +20,9 @@ function db(): PDO
             // Philippine time, so CURDATE() in SQL matches the local date
             $pdo->exec("SET NAMES utf8mb4 COLLATE utf8mb4_unicode_ci, time_zone = '+08:00'");
         } catch (PDOException $error) {
-            error_log('DormBase database error: ' . $error->getMessage());
+            error_log('DormiBase database error: ' . $error->getMessage());
             http_response_code(503);
-            exit('<h2>DormBase cannot reach its database.</h2>
+            exit('<h2>DormiBase cannot reach its database.</h2>
                   <p>Start MySQL in XAMPP, then check the settings in config/config.php.</p>');
         }
     }

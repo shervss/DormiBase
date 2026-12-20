@@ -7,7 +7,7 @@
  * empty space in the screenshot, the marker goes to a white margin outside it.
  * Finally, the result is measured again and an error is thrown if anything touches.
  */
-const COLOR = '#00875a';    // DormBase green
+const COLOR = '#00875a';    // DormiBase green
 const RADIUS = 14;          // marker size
 const CELL = 4;             // size of one step of a line
 const MARGIN = 60;          // largest white margin

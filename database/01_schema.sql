@@ -1,13 +1,13 @@
 -- =====================================================================
--- DormBase - 01_schema.sql
+-- DormiBase - 01_schema.sql
 -- Creates the database, tables, views, and the billing procedure.
--- WARNING: running this file deletes any existing DormBase data.
+-- WARNING: running this file deletes any existing DormiBase data.
 -- To update an older database without losing its records, use 04_update.sql.
 -- =====================================================================
 
-DROP DATABASE IF EXISTS dormbase;
-CREATE DATABASE dormbase CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-USE dormbase;
+DROP DATABASE IF EXISTS dormibase;
+CREATE DATABASE dormibase CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE dormibase;
 SET NAMES utf8mb4 COLLATE utf8mb4_unicode_ci;
 
 -- ---------------------------------------------------------------------
@@ -185,7 +185,7 @@ CREATE TABLE receipts (
     CONSTRAINT fk_receipt_user FOREIGN KEY (uploaded_by) REFERENCES users(user_id)
 ) ENGINE=InnoDB;
 
--- Reminders appear in the tenant's DormBase account.
+-- Reminders appear in the tenant's DormiBase account.
 CREATE TABLE reminders (
     reminder_id  INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
     bill_id      INT UNSIGNED NOT NULL,
@@ -332,7 +332,7 @@ DELIMITER ;
 -- DATABASE LOGIN USED BY THE WEBSITE (less powerful than root)
 -- If you change the password, also change it in config/config.php
 -- ---------------------------------------------------------------------
-CREATE USER IF NOT EXISTS 'dormbase_app'@'localhost' IDENTIFIED BY 'dormbase_local';
-CREATE USER IF NOT EXISTS 'dormbase_app'@'127.0.0.1' IDENTIFIED BY 'dormbase_local';
-GRANT SELECT, INSERT, UPDATE, DELETE, EXECUTE ON dormbase.* TO 'dormbase_app'@'localhost';
-GRANT SELECT, INSERT, UPDATE, DELETE, EXECUTE ON dormbase.* TO 'dormbase_app'@'127.0.0.1';
+CREATE USER IF NOT EXISTS 'dormibase_app'@'localhost' IDENTIFIED BY 'dormibase_local';
+CREATE USER IF NOT EXISTS 'dormibase_app'@'127.0.0.1' IDENTIFIED BY 'dormibase_local';
+GRANT SELECT, INSERT, UPDATE, DELETE, EXECUTE ON dormibase.* TO 'dormibase_app'@'localhost';
+GRANT SELECT, INSERT, UPDATE, DELETE, EXECUTE ON dormibase.* TO 'dormibase_app'@'127.0.0.1';

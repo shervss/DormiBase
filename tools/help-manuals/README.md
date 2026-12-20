@@ -4,10 +4,10 @@ Makes the four PDF manuals in `docs/manuals/` from the **Help & User Manual** of
 
 | File | For |
 |---|---|
-| `DormBase_Administrator_User_Manual.pdf` | Administrators (Download PDF button) |
-| `DormBase_Caretaker_User_Manual.pdf` | Caretakers (Download PDF button) |
-| `DormBase_Tenant_User_Manual.pdf` | Tenants (Download PDF button) |
-| `DormBase_Complete_User_Manual.pdf` | Academic submission. Not downloadable from the website. |
+| `DormiBase_Administrator_User_Manual.pdf` | Administrators (Download PDF button) |
+| `DormiBase_Caretaker_User_Manual.pdf` | Caretakers (Download PDF button) |
+| `DormiBase_Tenant_User_Manual.pdf` | Tenants (Download PDF button) |
+| `DormiBase_Complete_User_Manual.pdf` | Academic submission. Not downloadable from the website. |
 
 ## Make them again
 

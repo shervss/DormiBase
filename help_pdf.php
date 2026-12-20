@@ -8,9 +8,9 @@ $user = require_role('admin', 'caretaker', 'tenant');
 session_write_close();
 
 $files = [
-    'admin'     => 'DormBase_Administrator_User_Manual.pdf',
-    'caretaker' => 'DormBase_Caretaker_User_Manual.pdf',
-    'tenant'    => 'DormBase_Tenant_User_Manual.pdf',
+    'admin'     => 'DormiBase_Administrator_User_Manual.pdf',
+    'caretaker' => 'DormiBase_Caretaker_User_Manual.pdf',
+    'tenant'    => 'DormiBase_Tenant_User_Manual.pdf',
 ];
 $name = $files[$user['role']];
 $path = __DIR__ . '/docs/manuals/' . $name;

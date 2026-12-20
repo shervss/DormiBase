@@ -8,7 +8,7 @@ require_once __DIR__ . '/../config/config.php';
 require_once __DIR__ . '/db.php';
 require_once __DIR__ . '/functions.php';
 
-session_name('dormbase');
+session_name('dormibase');
 session_set_cookie_params(['httponly' => true, 'samesite' => 'Lax']);
 session_start();
 
@@ -79,7 +79,7 @@ function require_role(string ...$allowedRoles): array
 
 // ---------------------------------------------------------------------
 // Form protection (CSRF): each form carries a secret token, so other
-// websites cannot submit DormBase forms on a user's behalf.
+// websites cannot submit DormiBase forms on a user's behalf.
 // ---------------------------------------------------------------------
 
 function csrf_token(): string

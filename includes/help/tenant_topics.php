@@ -10,18 +10,18 @@ function tenant_topics(): array
         'first-login' => ['title' => 'Log in for the first time', 'category' => 'Getting started', 'icon' => 'log-in',
             'summary' => 'You do not need to register. The administrator or caretaker creates your account when you move in and gives you a username and a temporary password.',
             'steps' => [
-                help_step('Log in with your temporary password', 'Open DormBase in your browser and use the login details from the office.', 'account/login', [
+                help_step('Log in with your temporary password', 'Open DormiBase in your browser and use the login details from the office.', 'account/login', [
                     'Type your **Username**.',
                     'Type your temporary **Password**, including the dash.',
                     'Click **Log in**.',
                     'If your login does not work, ask the office to reset your password.',
                 ]),
-                help_step('Choose your own password', 'You must do this before you can use DormBase.', 'account/first-password', [
+                help_step('Choose your own password', 'You must do this before you can use DormiBase.', 'account/first-password', [
                     'Type the temporary password again in **Current password**.',
                     'Type a **New password** with at least 8 characters, then type it again in **Repeat new password**.',
                     'Click **Change password**.',
                 ]),
-                help_step('Start using DormBase', 'Your dashboard opens.', 'account/first-result', [
+                help_step('Start using DormiBase', 'Your dashboard opens.', 'account/first-result', [
                     'This message confirms that your new password is saved.',
                     'Use the menu to open your bills, receipts, and account.',
                 ], 'Use your new password from now on. The temporary password no longer works.'),
@@ -56,7 +56,7 @@ function tenant_topics(): array
                     '**Paid**: the payments already recorded by the office.',
                     '**Balance**: what you still need to pay for that month.',
                     '**Status**: the situation of the bill. The next topic explains each one.',
-                ], '', 'Pay at the dormitory office. DormBase does not accept online payments.'),
+                ], '', 'Pay at the dormitory office. DormiBase does not accept online payments.'),
             ]],
         'payment-status' => ['title' => 'Understand payment statuses', 'category' => 'Rent and payments', 'icon' => 'circle-help',
             'summary' => 'Each bill has a colored status, so you know what to do.',
@@ -120,7 +120,7 @@ function tenant_topics(): array
                 ], 'Your Dormitory ID uses the new picture the next time you open it.'),
             ]],
         'dormitory-id' => ['title' => 'Get your digital Dormitory ID', 'category' => 'My account', 'icon' => 'id-card',
-            'summary' => 'DormBase makes your ID from your official records. You need a profile picture and an assigned bed.',
+            'summary' => 'DormiBase makes your ID from your official records. You need a profile picture and an assigned bed.',
             'steps' => [
                 help_step('Open your Dormitory ID', 'Click **My Account** and go down to **Dormitory ID**.', 'dormitory-id/buttons', [
                     'Click **Preview ID** to see it on the screen.',
@@ -147,7 +147,7 @@ function tenant_topics(): array
         'log-out' => ['title' => 'Log out', 'category' => 'My account', 'icon' => 'log-out',
             'summary' => 'Always log out when you use a shared computer or phone.',
             'steps' => [
-                help_step('Log out of DormBase', 'The button is at the bottom of the menu. On a phone, tap the menu button at the top left first.', 'account/log-out', [
+                help_step('Log out of DormiBase', 'The button is at the bottom of the menu. On a phone, tap the menu button at the top left first.', 'account/log-out', [
                     'Click your name.',
                     'Click **Log out**.',
                 ], 'The login page appears again.'),

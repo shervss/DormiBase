@@ -15,15 +15,15 @@ const { chromium } = require('../help-screenshots/node_modules/playwright');
 const PHP = process.env.DORM_PHP || 'C:/xampp/php/php.exe';
 const OUTPUT = path.resolve(__dirname, '../../docs/manuals');
 const MANUALS = {
-    admin: { file: 'DormBase_Administrator_User_Manual.pdf', roles: ['admin'] },
-    caretaker: { file: 'DormBase_Caretaker_User_Manual.pdf', roles: ['caretaker'] },
-    tenant: { file: 'DormBase_Tenant_User_Manual.pdf', roles: ['tenant'] },
-    complete: { file: 'DormBase_Complete_User_Manual.pdf', roles: ['admin', 'caretaker', 'tenant'] },
+    admin: { file: 'DormiBase_Administrator_User_Manual.pdf', roles: ['admin'] },
+    caretaker: { file: 'DormiBase_Caretaker_User_Manual.pdf', roles: ['caretaker'] },
+    tenant: { file: 'DormiBase_Tenant_User_Manual.pdf', roles: ['tenant'] },
+    complete: { file: 'DormiBase_Complete_User_Manual.pdf', roles: ['admin', 'caretaker', 'tenant'] },
 };
 
 (async () => {
     const chosen = process.argv[2] ? [process.argv[2]] : Object.keys(MANUALS);
-    const folder = fs.mkdtempSync(path.join(os.tmpdir(), 'dormbase-pdf-'));
+    const folder = fs.mkdtempSync(path.join(os.tmpdir(), 'dormibase-pdf-'));
     const browser = await chromium.launch().catch(() => chromium.launch({ channel: 'chrome' }));
     let failed = false;
     fs.mkdirSync(OUTPUT, { recursive: true });

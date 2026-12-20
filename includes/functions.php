@@ -87,7 +87,7 @@ function flash(string $type, string $message): void
     $_SESSION['flash'][] = ['type' => $type, 'message' => $message];
 }
 
-/** The page a shared form came from. Only DormBase pages are accepted. */
+/** The page a shared form came from. Only DormiBase pages are accepted. */
 function back_page(string $default): string
 {
     $page = $_POST['back'] ?? '';

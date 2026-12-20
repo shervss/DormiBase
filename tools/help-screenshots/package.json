@@ -1,5 +1,5 @@
 {
-  "name": "dormbase-help-screenshots",
+  "name": "dormibase-help-screenshots",
   "private": true,
   "description": "Takes and annotates the screenshots of the Help & User Manual. Not used by the website itself.",
   "scripts": {

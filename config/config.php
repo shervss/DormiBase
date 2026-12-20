@@ -1,6 +1,6 @@
 <?php
 /**
- * DormBase settings. This is the only project file to edit when moving
+ * DormiBase settings. This is the only project file to edit when moving
  * the project to another computer.
  */
 
@@ -8,12 +8,12 @@
 // because the development computer has another MySQL server on 3306.
 const DB_HOST = '127.0.0.1';
 const DB_PORT = 3307;
-const DB_NAME = 'dormbase';
-const DB_USER = 'dormbase_app';
-const DB_PASS = 'dormbase_local';
+const DB_NAME = 'dormibase';
+const DB_USER = 'dormibase_app';
+const DB_PASS = 'dormibase_local';
 
 // Branding
-const APP_NAME  = 'DormBase';
+const APP_NAME  = 'DormiBase';
 const DORM_NAME = 'De La Misericordia Residences';
 
 // Receipt uploads

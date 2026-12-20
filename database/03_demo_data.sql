@@ -1,11 +1,11 @@
 -- =====================================================================
--- DormBase - 03_demo_data.sql   (OPTIONAL - fictional sample data)
+-- DormiBase - 03_demo_data.sql   (OPTIONAL - fictional sample data)
 -- 238 made-up tenants with logins, bills, and payments for presentations.
 -- Dates are relative to the day you import this file.
 -- Run it once, right after 02_initial_data.sql. Skip this file when
 -- starting with the dormitory's real records.
 -- =====================================================================
-USE dormbase;
+USE dormibase;
 SET NAMES utf8mb4 COLLATE utf8mb4_unicode_ci;
 START TRANSACTION;
 

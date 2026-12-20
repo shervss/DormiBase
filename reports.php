@@ -40,7 +40,7 @@ $summary = implode(' · ', $summary) ?: 'All records';
 // ---------------------------------------------------------------------
 if (isset($_GET['export'])) {
     header('Content-Type: text/csv; charset=utf-8');
-    header('Content-Disposition: attachment; filename="dormbase-' . $report . '-' . date('Y-m-d') . '.csv"');
+    header('Content-Disposition: attachment; filename="dormibase-' . $report . '-' . date('Y-m-d') . '.csv"');
     $file = fopen('php://output', 'w');
     fwrite($file, "\xEF\xBB\xBF"); // helps Excel read special characters
     // Text starting with = + - @ could run as a formula in Excel, so add a quote

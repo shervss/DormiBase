@@ -10,9 +10,9 @@ function staff_topics(bool $isAdmin): array
 
     // ------------------------------------------------------------ Getting started
     $topics['log-in'] = ['title' => 'Log in and find your way around', 'category' => 'Getting started', 'icon' => 'log-in',
-        'summary' => 'Open DormBase with your username and password, then use the menu to move between pages.',
+        'summary' => 'Open DormiBase with your username and password, then use the menu to move between pages.',
         'steps' => [
-            help_step('Log in', 'Open DormBase in your browser. The login page appears first.', 'dashboard/login', [
+            help_step('Log in', 'Open DormiBase in your browser. The login page appears first.', 'dashboard/login', [
                 'Type your **Username**.',
                 'Type your **Password**. It shows as dots so others cannot read it.',
                 'Click **Log in**.',
@@ -59,7 +59,7 @@ function staff_topics(bool $isAdmin): array
 
     // ------------------------------------------------------------ Tenants
     $topics['register-tenant'] = ['title' => 'Register a new tenant', 'category' => 'Tenants', 'icon' => 'user-plus',
-        'summary' => 'Add a tenant together with the emergency contact, bed, and rent. DormBase creates the tenant\'s login for you.',
+        'summary' => 'Add a tenant together with the emergency contact, bed, and rent. DormiBase creates the tenant\'s login for you.',
         'steps' => [
             help_step('Open the Tenants page', 'This page lists every tenant. Use it to find a tenant or add a new one.', 'tenants/list', [
                 'Click **Tenants** in the menu.',
@@ -91,8 +91,8 @@ function staff_topics(bool $isAdmin): array
                 'The **Temporary password** is different for every tenant.',
                 'Click **Copy Credentials** to copy both, then give them privately to the tenant.',
                 'Click **Done** after you have given or written down the details.',
-            ], 'At the first login, the tenant must choose a new password before using DormBase.',
-            'If two tenants would get the same username, DormBase adds a number at the end.'),
+            ], 'At the first login, the tenant must choose a new password before using DormiBase.',
+            'If two tenants would get the same username, DormiBase adds a number at the end.'),
             help_step('Reset a forgotten password', 'Open the tenant\'s record from the **Tenants** page.', 'tenants/reset-password', [
                 'Check that this is the right tenant.',
                 'This is the tenant\'s **Username**. It stays the same after a reset.',
@@ -205,7 +205,7 @@ function staff_topics(bool $isAdmin): array
 
     // ------------------------------------------------------------ Payments
     $topics['record-payment'] = ['title' => 'Record a rental payment', 'category' => 'Payments & Receipts', 'icon' => 'credit-card',
-        'summary' => 'Record a payment after you receive the money and write the paper cash invoice. DormBase does not collect money online.',
+        'summary' => 'Record a payment after you receive the money and write the paper cash invoice. DormiBase does not collect money online.',
         'steps' => [
             help_step('Find the bill', 'Click **Payment Records** in the menu. Unpaid bills are listed first.', 'payments/bills', [
                 'Stay on **Monthly bills**.',
@@ -310,14 +310,14 @@ function staff_topics(bool $isAdmin): array
         ]];
 
     $topics['reminders'] = ['title' => 'Send rental reminders', 'category' => 'Due & Reminders', 'icon' => 'bell-ring',
-        'summary' => 'A reminder appears in the tenant\'s DormBase account. It is not sent by text message or email.',
+        'summary' => 'A reminder appears in the tenant\'s DormiBase account. It is not sent by text message or email.',
         'steps' => [
             help_step('Send a reminder', 'Click **Due & Overdue** in the menu.', 'due/remind', [
                 'Click **Remind all** to remind everyone in the list who was not reminded today.',
                 '**Last reminder** shows when the tenant was last reminded.',
                 'Click **Remind** to remind one tenant.',
             ]),
-            help_step('Check the result', 'DormBase writes the message for you, with the month, due date, and balance.', 'due/remind-result', [
+            help_step('Check the result', 'DormiBase writes the message for you, with the month, due date, and balance.', 'due/remind-result', [
                 'This message confirms that the reminder was sent.',
                 'The date of the reminder appears here.',
             ], 'The tenant sees a red dot on the bell and the message on their dashboard.'),
@@ -388,7 +388,7 @@ function staff_topics(bool $isAdmin): array
     $topics['log-out'] = ['title' => 'Log out', 'category' => 'Accounts', 'icon' => 'log-out',
         'summary' => 'Always log out when you leave the computer, so no one else can use your account.',
         'steps' => [
-            help_step('Log out of DormBase', 'The button is at the bottom of the menu.', 'account/log-out', [
+            help_step('Log out of DormiBase', 'The button is at the bottom of the menu.', 'account/log-out', [
                 'Click your name.',
                 'Click **Log out**.',
             ], 'The login page appears again.'),
@@ -402,12 +402,12 @@ function staff_faqs(bool $isAdmin): array
 {
     return [
         ['How do I register a new tenant?', 'Open **Tenants** and click **Add tenant**. Fill in the tenant information, emergency contact, bed, and rent, then click **Add tenant** at the bottom.', 'register-tenant'],
-        ['How are tenant usernames generated?', 'DormBase joins the first letter of the first name, the last name, and the last 4 digits of the mobile number. Maria Santos with 0917 000 1234 becomes msantos1234. If it is already used, a number is added at the end.', 'tenant-login'],
+        ['How are tenant usernames generated?', 'DormiBase joins the first letter of the first name, the last name, and the last 4 digits of the mobile number. Maria Santos with 0917 000 1234 becomes msantos1234. If it is already used, a number is added at the end.', 'tenant-login'],
         ['How do I reset a tenant\'s password?', 'Open the tenant\'s record and click **Reset password**. A new temporary password is shown once. The tenant must change it at the next login.', 'tenant-login'],
         ['How do I check available beds?', 'Open **Rooms & Beds** and click **With available beds**. Green beds are available.', 'check-beds'],
         ['How do I record a partial payment?', 'Click **Record payment** beside the bill and type the smaller amount. The bill becomes **Partially paid** and keeps the remaining balance.', 'partial-payment'],
         ['How do I upload a payment receipt?', 'Choose the file while recording the payment, or open **Receipts**, click **Payments without a receipt**, and click **Upload**.', 'receipts'],
-        ['How does DormBase determine overdue payments?', 'A bill is overdue when its due date has passed and it still has a balance. A bill due within 10 days is shown as **Due soon**. This happens automatically.', 'due-overdue'],
+        ['How does DormiBase determine overdue payments?', 'A bill is overdue when its due date has passed and it still has a balance. A bill due within 10 days is shown as **Due soon**. This happens automatically.', 'due-overdue'],
         ['How do I send a rental reminder?', 'Open **Due & Overdue** and click **Remind** beside the tenant, or **Remind all**. The reminder appears in the tenant\'s account.', 'reminders'],
         $isAdmin
             ? ['I recorded a wrong payment. What should I do?', 'Open **Payment history**, click **Void** beside the payment, and type the reason. Then record the correct payment.', 'correct-payment']

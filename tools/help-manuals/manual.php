@@ -102,13 +102,13 @@ function print_manual(string $role, int $level): void
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <title>DormBase <?= e($title) ?></title>
+    <title>DormiBase <?= e($title) ?></title>
     <link rel="stylesheet" href="<?= $fileUrl(__DIR__ . '/print.css') ?>">
 </head>
 <body data-logo="<?= $logo ?>" data-title="<?= e($title) ?>">
 
 <div id="cover">
-    <img src="<?= $logo ?>" alt="DormBase logo">
+    <img src="<?= $logo ?>" alt="DormiBase logo">
 
     <p class="cover-about">A Web-Based Dormitory Management System</p>
     <p class="cover-place">De La Misericordia Residences</p>
@@ -120,13 +120,13 @@ function print_manual(string $role, int $level): void
 <div id="source">
 <?php if ($complete): ?>
     <section class="block">
-        <?= print_heading(1, 'Introduction to DormBase', 'introduction', 'category') ?>
-        <p>DormBase is the web-based dormitory management system of De La Misericordia Residences. It keeps the records of tenants, rooms, beds, rental bills, payments, and receipts in one MySQL database, so the office no longer needs to search through separate logbooks.</p>
+        <?= print_heading(1, 'Introduction to DormiBase', 'introduction', 'category') ?>
+        <p>DormiBase is the web-based dormitory management system of De La Misericordia Residences. It keeps the records of tenants, rooms, beds, rental bills, payments, and receipts in one MySQL database, so the office no longer needs to search through separate logbooks.</p>
         <p>The dormitory started with 66 rooms on four floors. Each room has several beds, and each bed is rented to one tenant. A bed ID such as A02-B1 means Room A02, Bed 1.</p>
     </section>
     <section class="block">
-        <?= print_heading(2, 'Who uses DormBase', 'who-uses-dormbase') ?>
-        <p>DormBase has three user roles. Each role sees only the pages and records that it needs.</p>
+        <?= print_heading(2, 'Who uses DormiBase', 'who-uses-dormibase') ?>
+        <p>DormiBase has three user roles. Each role sees only the pages and records that it needs.</p>
         <table>
             <tr><th>Role</th><th>What the role can do</th></tr>
             <tr><td>Administrator</td><td>Manages tenants, rooms, beds, payments, receipts, reminders, and reports. Only administrators can correct payments and bills, add or remove rooms and beds, and manage user accounts.</td></tr>
@@ -135,8 +135,8 @@ function print_manual(string $role, int $level): void
         </table>
     </section>
     <section class="block">
-        <?= print_heading(2, 'What DormBase does not do', 'limits') ?>
-        <p>DormBase records payments that the office has already received. It does not collect money online and does not issue official receipts. The paper cash invoice remains the official proof of payment.</p>
+        <?= print_heading(2, 'What DormiBase does not do', 'limits') ?>
+        <p>DormiBase records payments that the office has already received. It does not collect money online and does not issue official receipts. The paper cash invoice remains the official proof of payment.</p>
     </section>
 <?php endif; ?>
     <section class="block">
@@ -146,8 +146,8 @@ function print_manual(string $role, int $level): void
         <?php else: ?>
             <p>This manual is for <?= e(ROLE_ABOUT[$roles[0]]) ?> Use the table of contents to find the task that you want to do, then follow its steps in order.</p>
         <?php endif; ?>
-        <p>Each step has a screenshot of the actual DormBase page. The green numbers in the screenshot match the numbered explanations below it. Words in <strong>bold</strong> are the names of buttons, fields, and pages, written as they appear on the screen.</p>
-        <p>All names, contact details, and amounts in the screenshots are fictional samples. The same guides are in DormBase under <strong>Help &amp; User Manual</strong>.</p>
+        <p>Each step has a screenshot of the actual DormiBase page. The green numbers in the screenshot match the numbered explanations below it. Words in <strong>bold</strong> are the names of buttons, fields, and pages, written as they appear on the screen.</p>
+        <p>All names, contact details, and amounts in the screenshots are fictional samples. The same guides are in DormiBase under <strong>Help &amp; User Manual</strong>.</p>
     </section>
 
 <?php

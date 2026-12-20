@@ -30,13 +30,13 @@ if (form_submitted()) {
     if (!$bills) {
         flash('warning', 'No new reminders to send. They were already sent today, or the bills are paid.');
     } elseif (count($bills) === 1 && $withoutLogin) {
-        flash('warning', 'Reminder saved, but ' . $bills[0]['tenant_name'] . ' has no active DormBase login. '
+        flash('warning', 'Reminder saved, but ' . $bills[0]['tenant_name'] . ' has no active DormiBase login. '
                        . 'Please also contact them at ' . show_phone($bills[0]['phone']) . '.');
     } elseif (count($bills) === 1) {
         flash('success', 'Reminder sent to ' . $bills[0]['tenant_name'] . '.');
     } else {
         flash('success', count($bills) . ' reminders saved. ' . count($withoutLogin)
-                       . ' of these tenants have no active DormBase login and should be contacted by phone.');
+                       . ' of these tenants have no active DormiBase login and should be contacted by phone.');
     }
 }
 redirect(back_page('due.php'));

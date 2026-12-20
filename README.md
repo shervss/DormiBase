@@ -1,6 +1,6 @@
-# DormBase
+# DormiBase
 
-A web-based dormitory management system for **De La Misericordia Residences**. DormBase replaces the manual logbooks for tenants, beds, rent, and receipts with one database.
+A web-based dormitory management system for **De La Misericordia Residences**. DormiBase replaces the manual logbooks for tenants, beds, rent, and receipts with one database.
 
 **Contents:** [Features](#features) · [Technology](#technology) · [Installation](#installation) · [Database](#database) · [Accounts](#accounts) · [Folders](#folders) · [Cloudflare Tunnel](#cloudflare-tunnel) · [User manuals](#user-manuals) · [Scope and limitations](#scope-and-limitations) · [Maintenance](#maintenance) · [Acknowledgments](#acknowledgments)
 
@@ -40,23 +40,23 @@ A web-based dormitory management system for **De La Misericordia Residences**. D
 | Tables, charts, icons | DataTables, Chart.js, Lucide |
 | Pictures and IDs | PHP GD extension |
 
-DormBase uses plain PHP without a framework. All libraries are in `assets/vendor/`, so the website works without internet.
+DormiBase uses plain PHP without a framework. All libraries are in `assets/vendor/`, so the website works without internet.
 
 ## Installation
 
 1. Install XAMPP with PHP 8.2.
-2. Download the project from GitHub into `C:\xampp\htdocs\dormbase`:
+2. Download the project from GitHub into `C:\xampp\htdocs\dormibase`:
 
    ```
    cd /d C:\xampp\htdocs
-   git clone https://github.com/shervss/DormiBase.git dormbase
+   git clone https://github.com/shervss/DormiBase.git dormibase
    ```
 
-   Without Git, use **Code → Download ZIP** on GitHub, then rename the extracted folder to `dormbase`.
+   Without Git, use **Code → Download ZIP** on GitHub, then rename the extracted folder to `dormibase`.
 3. In `config/config.php`, change `DB_PORT` to `3306`, the usual port of XAMPP.
 4. Turn on `extension=gd` in `C:\xampp\php\php.ini`.
 5. Start Apache and MySQL, then import `01_schema.sql` and `02_initial_data.sql`.
-6. Open <http://localhost/dormbase> and log in as `admin`.
+6. Open <http://localhost/dormibase> and log in as `admin`.
 
 The exact commands, daily use, and solutions to common problems are in **[HOW_TO_RUN.md](HOW_TO_RUN.md)**.
 
@@ -72,18 +72,18 @@ The settings are in `config/config.php`:
 |---|---|---|
 | `DB_HOST` | `127.0.0.1` | |
 | `DB_PORT` | `3307` | Port of the development computer. Most computers use `3306`. |
-| `DB_NAME` | `dormbase` | |
-| `DB_USER`, `DB_PASS` | `dormbase_app`, `dormbase_local` | Created by `01_schema.sql`. This user can read and change records, but cannot change the tables. |
+| `DB_NAME` | `dormibase` | |
+| `DB_USER`, `DB_PASS` | `dormibase_app`, `dormibase_local` | Created by `01_schema.sql`. This user can read and change records, but cannot change the tables. |
 
 ### Files
 
 | File in `database/` | When to use it |
 |---|---|
-| `01_schema.sql` | Always. Creates the tables, views, and billing procedure. **It erases any existing DormBase data.** |
+| `01_schema.sql` | Always. Creates the tables, views, and billing procedure. **It erases any existing DormiBase data.** |
 | `02_initial_data.sql` | Always. Adds 4 floors, 66 rooms, 304 beds, and the first administrator. |
 | `03_demo_data.sql` | Optional. Adds 238 fictional tenants with logins, bills, and payments. |
 | `create_sample_files.php` | Optional, after `03`. Draws profile pictures and sample invoices for the fictional tenants. |
-| `04_update.sql` | Only for a database from the first version of DormBase. It updates the tables and keeps all records. |
+| `04_update.sql` | Only for a database from the first version of DormiBase. It updates the tables and keeps all records. |
 
 ### Tables
 
@@ -128,12 +128,12 @@ All 238 sample tenants use `Tenant@123`. Their usernames are in **User Accounts*
 
 **These passwords are public. Change them before real use or before sharing the website online.**
 
-Tenants cannot register by themselves. When staff add a tenant, DormBase makes the username from the first letter of the first name, the surname, and the last 4 digits of the mobile number.
+Tenants cannot register by themselves. When staff add a tenant, DormiBase makes the username from the first letter of the first name, the surname, and the last 4 digits of the mobile number.
 
 ## Folders
 
 ```
-DormBase/
+DormiBase/
 ├── *.php                 One file per page, such as tenants.php and payments.php
 ├── config/config.php     Database connection, dormitory name, and upload limits
 ├── includes/             Shared PHP code
@@ -148,6 +148,7 @@ DormBase/
 ├── assets/               CSS, JavaScript, fonts, images, libraries, and manual pictures
 ├── database/             SQL files and the sample picture script
 ├── docs/manuals/         PDF user manuals and their pictures
+├── docs/documentation/   IMRAD project documentation (PDF and editable Word file) and its diagrams
 ├── tools/                Scripts that make the manual pictures and PDFs
 └── uploads/              Receipts and profile pictures (not in Git)
 ```
@@ -158,23 +159,23 @@ Each page file has its PHP code at the top and its HTML below. The website does 
 
 A tunnel gives the website on this computer a temporary public address. It is optional and useful for a demonstration. The website is online only while Apache, MySQL, and the tunnel are running.
 
-Use port **8081**, not port 80. Port 8081 shows only the DormBase pages, while port 80 could also expose phpMyAdmin.
+Use port **8081**, not port 80. Port 8081 shows only the DormiBase pages, while port 80 could also expose phpMyAdmin.
 
 **Set up once**
 
 1. Install [cloudflared](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/downloads/).
-2. Add this to the end of `C:\xampp\apache\conf\extra\httpd-vhosts.conf`. Change both folder paths if DormBase is somewhere else.
+2. Add this to the end of `C:\xampp\apache\conf\extra\httpd-vhosts.conf`. Change both folder paths if DormiBase is somewhere else.
 
    ```apache
    Listen 127.0.0.1:8081
    <VirtualHost 127.0.0.1:8081>
-       DocumentRoot "C:/xampp/htdocs/dormbase"
-       <Directory "C:/xampp/htdocs/dormbase">
+       DocumentRoot "C:/xampp/htdocs/dormibase"
+       <Directory "C:/xampp/htdocs/dormibase">
            AllowOverride All
            Require all granted
            DirectoryIndex index.php
        </Directory>
-       # Only DormBase pages and the assets folder can be opened
+       # Only DormiBase pages and the assets folder can be opened
        <LocationMatch "^/(?!([a-z_]+\.php|assets/.*)?$)">
            Require all denied
        </LocationMatch>
@@ -183,9 +184,9 @@ Use port **8081**, not port 80. Port 8081 shows only the DormBase pages, while p
    </VirtualHost>
    ```
 
-3. Restart Apache, then open <http://127.0.0.1:8081> to check that the login page appears. For normal use on this computer, keep using <http://localhost/dormbase>.
+3. Restart Apache, then open <http://127.0.0.1:8081> to check that the login page appears. For normal use on this computer, keep using <http://localhost/dormibase>.
 
-The development computer already has this setup, in `C:\xampp\apache\conf\extra\httpd-dormbase.conf`.
+The development computer already has this setup, in `C:\xampp\apache\conf\extra\httpd-dormibase.conf`.
 
 **Every time**
 
@@ -207,23 +208,23 @@ Each role can read its own guide in **Help & User Manual** and save it with **Do
 
 | File in `docs/manuals/` | For |
 |---|---|
-| `DormBase_Administrator_User_Manual.pdf` | Administrators |
-| `DormBase_Caretaker_User_Manual.pdf` | Caretakers |
-| `DormBase_Tenant_User_Manual.pdf` | Tenants |
-| `DormBase_Complete_User_Manual.pdf` | Academic submission, with all three roles |
+| `DormiBase_Administrator_User_Manual.pdf` | Administrators |
+| `DormiBase_Caretaker_User_Manual.pdf` | Caretakers |
+| `DormiBase_Tenant_User_Manual.pdf` | Tenants |
+| `DormiBase_Complete_User_Manual.pdf` | Academic submission, with all three roles |
 
 The website and the PDFs use the same text, in `includes/help/`. After changing it, follow [tools/help-manuals/README.md](tools/help-manuals/README.md) to make the PDFs again. To take new pictures, see [tools/help-screenshots/README.md](tools/help-screenshots/README.md).
 
 ## Scope and limitations
 
-**DormBase covers** tenant records, rooms and beds, monthly rent, recorded payments, uploaded receipts, reminders, reports, and user accounts of one dormitory.
+**DormiBase covers** tenant records, rooms and beds, monthly rent, recorded payments, uploaded receipts, reminders, reports, and user accounts of one dormitory.
 
 **It does not cover:**
 
 - **Online payment.** Staff record payments that the office has already received.
 - **Official receipts.** The paper cash invoice remains the official proof of payment. The uploaded file is a copy.
-- **Email and text messages.** Reminders appear only inside DormBase.
-- **Other charges,** such as electricity, water, deposits, and penalties. DormBase bills only the monthly rent.
+- **Email and text messages.** Reminders appear only inside DormiBase.
+- **Other charges,** such as electricity, water, deposits, and penalties. DormiBase bills only the monthly rent.
 - **Tenant self-registration.** Staff create every tenant account.
 - **Several dormitories.** The system is for one building.
 - **Permanent hosting.** It runs on a local computer. Other people can reach it only through the temporary tunnel.
@@ -231,7 +232,7 @@ The website and the PDFs use the same text, in `includes/help/`. After changing 
 
 ## Maintenance
 
-**Backup:** export the `dormbase` database in phpMyAdmin **and** copy the `uploads` folder. One without the other is incomplete.
+**Backup:** export the `dormibase` database in phpMyAdmin **and** copy the `uploads` folder. One without the other is incomplete.
 
 | To change | Edit |
 |---|---|
@@ -243,7 +244,7 @@ The website and the PDFs use the same text, in `includes/help/`. After changing 
 
 ## Acknowledgments
 
-DormBase was developed as a final project in Database Management Systems for De La Misericordia Residences.
+DormiBase was developed as a final project in Database Management Systems for De La Misericordia Residences.
 
 It uses these open-source works. Their license texts are in `assets/vendor/LICENSES.txt` and `assets/fonts/OFL.txt`.
 

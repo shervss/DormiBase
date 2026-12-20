@@ -31,7 +31,7 @@ require 'includes/header.php';
 <section class="panel">
     <div class="panel-head">
         <div><h2>Unpaid bills</h2>
-            <span class="muted">Reminders appear in the tenant's DormBase account.</span></div>
+            <span class="muted">Reminders appear in the tenant's DormiBase account.</span></div>
         <?php if ($bills): ?>
             <form method="post" action="remind.php" data-confirm="Send a reminder for every due and overdue bill that was not reminded today?">
                 <?= csrf_field() ?><input type="hidden" name="all" value="1">

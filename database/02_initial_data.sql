@@ -1,8 +1,8 @@
 -- =====================================================================
--- DormBase - 02_initial_data.sql
+-- DormiBase - 02_initial_data.sql
 -- Floors, the 66 initial rooms, their 304 beds, and the first admin login.
 -- =====================================================================
-USE dormbase;
+USE dormibase;
 
 INSERT INTO floors (floor_code, floor_name) VALUES
     ('A', 'Ground Floor'),

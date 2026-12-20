@@ -1,13 +1,13 @@
 -- =====================================================================
--- DormBase - 04_update.sql
--- ONLY for a database made with the first version of DormBase. New
+-- DormiBase - 04_update.sql
+-- ONLY for a database made with the first version of DormiBase. New
 -- installations do not need it: 01_schema.sql already has this structure.
 -- Updates the database WITHOUT deleting it. All tenants, stays, bills,
 -- payments, and receipts are kept. It is safe to run more than once.
 -- Adds: middle name, profile picture, dormitory ID date, checked mobile
 -- numbers, 7-digit cash invoice numbers, and receipt replacement.
 -- =====================================================================
-USE dormbase;
+USE dormibase;
 SET NAMES utf8mb4 COLLATE utf8mb4_unicode_ci;
 
 DROP FUNCTION IF EXISTS has_column;

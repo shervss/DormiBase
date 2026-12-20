@@ -1,4 +1,4 @@
-DormBase uses these open-source libraries. Each license is copied from the original package.
+DormiBase uses these open-source libraries. Each license is copied from the original package.
 
 ======================================================================
 Bootstrap 5.3.9 (bootstrap.min.css, bootstrap.bundle.min.js)
