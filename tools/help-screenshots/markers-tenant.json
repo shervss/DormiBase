@@ -1,0 +1,19 @@
+{
+  "account/tenant-login-annotated.png": 4,
+  "account/tenant-first-password-annotated.png": 3,
+  "account/tenant-first-result-annotated.png": 2,
+  "dashboard/tenant-overview-annotated.png": 4,
+  "dashboard/tenant-reminders-annotated.png": 3,
+  "rental-history/tenant-bills-annotated.png": 5,
+  "rental-history/tenant-payments-annotated.png": 4,
+  "receipts/tenant-list-annotated.png": 3,
+  "receipts/tenant-file-annotated.png": 4,
+  "account/tenant-information-annotated.png": 5,
+  "account/tenant-profile-picture-annotated.png": 3,
+  "account/tenant-profile-picture-result-annotated.png": 3,
+  "dormitory-id/tenant-buttons-annotated.png": 4,
+  "dormitory-id/tenant-preview-annotated.png": 3,
+  "account/tenant-change-password-annotated.png": 4,
+  "account/tenant-log-out-annotated.png": 2,
+  "rental-history/tenant-statuses-annotated.png": 3
+}

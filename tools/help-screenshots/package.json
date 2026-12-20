@@ -1,0 +1,13 @@
+{
+  "name": "dormbase-help-screenshots",
+  "private": true,
+  "description": "Takes and annotates the screenshots of the Help & User Manual. Not used by the website itself.",
+  "scripts": {
+    "setup": "npm install && npx playwright install chromium",
+    "screenshots": "node capture.js",
+    "check": "node check.js"
+  },
+  "dependencies": {
+    "playwright": "^1.66.1"
+  }
+}

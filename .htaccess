@@ -1,0 +1,5 @@
+# Do not list folder contents
+Options -Indexes
+
+# Hide the Git history and other hidden files
+RedirectMatch 404 "/\.(git|htaccess)"
